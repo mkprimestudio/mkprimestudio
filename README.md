@@ -4,7 +4,7 @@
 
 **أدوات وتطبيقات ويب عربية تعمل داخل المتصفح — بدون حساب، وبدون رفع ملفاتك.**
 
-[![Piclabs](https://img.shields.io/badge/piclabs.app-602%20tools-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://piclabs.app)
+[![Piclabs](https://img.shields.io/badge/piclabs.app-617%20tools-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://piclabs.app)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-2563EB?style=for-the-badge)](https://github.com/mkprimestudio/piclabs/blob/main/LICENSE)
 
 </div>
@@ -28,6 +28,24 @@ The main project is **[Piclabs](https://piclabs.app)** — 602 tools for PDFs, i
 | **Piclabs** | 602 أداة ملفات داخل المتصفح — PDF، صور، صوت وفيديو، نصوص، بيانات، كود. ملفاتك على جهازك. · 602 browser tools for files, images and code. | [piclabs.app](https://piclabs.app) · [الكود](https://github.com/mkprimestudio/piclabs) |
 | **سودوكو طول الوقت** · Sudoku All the Time | سودوكو بخمس درجات صعوبة وتحدي يومي وتلميحات مشروحة. · Sudoku with 5 difficulties and a daily challenge. | [العب](https://mkprimestudio.github.io/sudoku-all-the-time/) |
 | **2048 Merge Prime** | 2048 بأربع أنماط و24 ثيم، ونسخة أندرويد. · 2048 with 4 modes and 24 themes. | [العب](https://mkprimestudio.github.io/merge-2048-prime/) |
+
+### تطبيقات أندرويد · Android apps
+
+| التطبيق | الوصف | الرابط |
+| --- | --- | --- |
+| **Quotient** | تقسيم الفاتورة بالقرش — Bill splitter with tip and cent-accurate shares. | [الكود](https://github.com/mkprimestudio/quotient) |
+| **Norva** | CSV لرسم بياني في خطوة — CSV to chart. | [الكود](https://github.com/mkprimestudio/norva) |
+| **Ochre** | محرر صور بسيط — Simple photo editor. | [الكود](https://github.com/mkprimestudio/ochre) |
+| **Murmur** | قص ملفات الصوت — Trim audio files. | [الكود](https://github.com/mkprimestudio/murmur) |
+| **Bale** | ضغط وفك ملفات ZIP — Zip and unzip. | [الكود](https://github.com/mkprimestudio/bale) |
+| **Sluice** | إدارة التنزيلات — Downloads organizer. | [الكود](https://github.com/mkprimestudio/sluice) |
+| **Meridian** | فروق التوقيت — Time zone converter. | [الكود](https://github.com/mkprimestudio/meridian) |
+
+## مكتبة البرومبتات · Prompt Library
+
+470 برومبت في 18 قسم، عربي وإنجليزي — [piclabs.app/prompts](https://piclabs.app/prompts)
+
+470 prompts across 18 categories, in Arabic and English — [piclabs.app/prompts](https://piclabs.app/prompts)
 
 <div align="center">
 
