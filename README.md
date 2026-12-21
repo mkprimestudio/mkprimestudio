@@ -25,7 +25,7 @@ The main project is **[Piclabs](https://piclabs.app)** — 617 tools for PDFs, i
 
 | المشروع | الوصف | الرابط |
 | --- | --- | --- |
-| **Piclabs** | 617 أداة ملفات داخل المتصفح — PDF، صور، صوت وفيديو، نصوص، بيانات، كود. ملفاتك على جهازك. · 602 browser tools for files, images and code. | [piclabs.app](https://piclabs.app) · [الكود](https://github.com/mkprimestudio/piclabs) |
+| **Piclabs** | 617 أداة ملفات داخل المتصفح — PDF، صور، صوت وفيديو، نصوص، بيانات، كود. ملفاتك على جهازك. · 617 browser tools for files, images and code. | [piclabs.app](https://piclabs.app) · [الكود](https://github.com/mkprimestudio/piclabs) |
 | **Prompt Library** | 470 برومبت جاهز للذكاء الاصطناعي في 18 قسم، عربي وإنجليزي، كل برومبت في ملف. · 470 AI prompts in 18 categories, Arabic and English. | [الكود](https://github.com/mkprimestudio/prompt-library) · [piclabs.app/prompts](https://piclabs.app/prompts) |
 | **سودوكو طول الوقت** · Sudoku All the Time | سودوكو بخمس درجات صعوبة وتحدي يومي وتلميحات مشروحة. · Sudoku with 5 difficulties and a daily challenge. | [العب](https://mkprimestudio.github.io/sudoku-all-the-time/) |
 | **2048 Merge Prime** | 2048 بأربع أنماط و24 ثيم، ونسخة أندرويد. · 2048 with 4 modes and 24 themes. | [العب](https://mkprimestudio.github.io/merge-2048-prime/) |
