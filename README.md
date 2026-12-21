@@ -2,24 +2,24 @@
 
 # MK Prime Studio
 
-**أدوات وتطبيقات ويب تعمل داخل المتصفح، بالإنجليزي والعربي — بدون حساب، وبدون رفع ملفاتك.**
+**Browser tools that run entirely on your device — in English and Arabic. No sign-up, no uploads.**
 
 [![Piclabs](https://img.shields.io/badge/piclabs.app-617%20tools-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://piclabs.app)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-2563EB?style=for-the-badge)](https://github.com/mkprimestudio/piclabs/blob/main/LICENSE)
 
 </div>
 
-## عربي
-
-أبني أدوات وتطبيقات ويب خفيفة تشتغل في المتصفح على الموبايل والكمبيوتر. القاعدة اللي بمشي عليها: الملف يفضل على جهاز المستخدم، مفيش تسجيل، والموقع يشتغل بدون إنترنت بعد أول زيارة.
-
-أكبر مشروع هو **[Piclabs](https://piclabs.app)** — 617 أداة لملفات PDF والصور والصوت والنصوص والبيانات والكود، بالعربية والإنجليزية. وجنبه لعبتين عربيتين مجانيتين على المتصفح.
-
 ## English
 
 I build lightweight web apps that run entirely in the browser, in English and Arabic, on phone and desktop. The rule I work by: your file stays on your device, no sign-up, and the app keeps working offline after the first visit.
 
 The main project is **[Piclabs](https://piclabs.app)** — 617 tools for PDFs, images, audio, text, data and code, in Arabic and English. Alongside it, two free Arabic browser games.
+
+### العربية
+
+أبني أدوات وتطبيقات ويب خفيفة تشتغل في المتصفح على الموبايل والكمبيوتر. القاعدة اللي بمشي عليها: الملف يفضل على جهاز المستخدم، مفيش تسجيل، والموقع يشتغل بدون إنترنت بعد أول زيارة.
+
+أكبر مشروع هو **[Piclabs](https://piclabs.app)** — 617 أداة لملفات PDF والصور والصوت والنصوص والبيانات والكود، بالعربية والإنجليزية. وجنبه لعبتين عربيتين مجانيتين على المتصفح.
 
 ## المشاريع · Projects
 
