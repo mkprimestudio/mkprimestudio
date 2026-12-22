@@ -26,7 +26,7 @@ The main project is **[Piclabs](https://piclabs.app)** — 617 tools for PDFs, i
 | المشروع | الوصف | الرابط |
 | --- | --- | --- |
 | **Piclabs** | 617 أداة ملفات داخل المتصفح — PDF، صور، صوت وفيديو، نصوص، بيانات، كود. ملفاتك على جهازك. · 617 browser tools for files, images and code. | [piclabs.app](https://piclabs.app) · [الكود](https://github.com/mkprimestudio/piclabs) |
-| **Prompt Library** | 470 برومبت جاهز للذكاء الاصطناعي في 18 قسم، عربي وإنجليزي، كل برومبت في ملف. · 470 AI prompts in 18 categories, Arabic and English. | [الكود](https://github.com/mkprimestudio/prompt-library) · [piclabs.app/prompts](https://piclabs.app/prompts) |
+| **Prompt Library** | 520 برومبت جاهز للذكاء الاصطناعي في 18 قسم، عربي وإنجليزي، كل برومبت في ملف. · 520 AI prompts in 18 categories, Arabic and English. | [الكود](https://github.com/mkprimestudio/prompt-library) · [piclabs.app/prompts](https://piclabs.app/prompts) |
 
 ### تطبيقات أندرويد · Android apps
 
@@ -42,9 +42,9 @@ The main project is **[Piclabs](https://piclabs.app)** — 617 tools for PDFs, i
 
 ## مكتبة البرومبتات · Prompt Library
 
-470 برومبت في 18 قسم، عربي وإنجليزي — [piclabs.app/prompts](https://piclabs.app/prompts)
+520 برومبت في 18 قسم، عربي وإنجليزي — [piclabs.app/prompts](https://piclabs.app/prompts)
 
-470 prompts across 18 categories, in Arabic and English — [piclabs.app/prompts](https://piclabs.app/prompts)
+520 prompts across 18 categories, in Arabic and English — [piclabs.app/prompts](https://piclabs.app/prompts)
 
 <div align="center">
 
